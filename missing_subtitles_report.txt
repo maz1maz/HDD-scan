@@ -1,0 +1,562 @@
+==================================================================
+        ULTRA SMART SUBTITLE AUDIT REPORT - DRIECTORY ARCHIVE
+==================================================================
+
+Audit Rules Applied:
+  1. EXCLUDED all folders containing 'extras', 'bonus', 'sample', 'trailer'.
+  2. Checked ONLY the single largest file (Main Movie) in Movie folders.
+  3. Consolidated TV Series missing episodes into Season-level summaries.
+  4. Checked 11 subtitle formats: .SRT, .SUB, .IDX, .ASS, .SSA, .TXT, .VOB, .VTT, .SMI, .SAMI, .RT
+
+Summary Statistics:
+-------------------
+Movies Missing Subtitles (Main files only)   : 170
+TV Series Seasons with Missing Subtitles      : 7
+
+==================================================================
+         1. TV SERIES SEASONS MISSING SUBTITLES
+==================================================================
+
+ 1. ? - Season 1
+    [Status] : Missing subtitles for Ep 1-21 (182 episodes)
+    [Folder] : G:\Movies\BIG LITTLE LIES\1
+--------------------------------------------------------------------------------
+ 2. ? - Season 2
+    [Status] : Missing subtitles for Ep 1-13 (26 episodes)
+    [Folder] : G:\Movies\BIG LITTLE LIES\2
+--------------------------------------------------------------------------------
+ 3. ? - Season 3
+    [Status] : Missing subtitles for Ep 1-13 (19 episodes)
+    [Folder] : G:\Movies\six feet\season 3
+--------------------------------------------------------------------------------
+ 4. ? - Season 4
+    [Status] : Missing subtitles for Ep 1-12 (12 episodes)
+    [Folder] : G:\Movies\six feet\season 4
+--------------------------------------------------------------------------------
+ 5. ? - Season 5
+    [Status] : Missing subtitles for Ep 1-12 (12 episodes)
+    [Folder] : G:\Movies\six feet\season 5
+--------------------------------------------------------------------------------
+ 6. ? - Season 18
+    [Status] : Missing subtitles for Ep 8 (1 episodes)
+    [Folder] : G:\Movies
+--------------------------------------------------------------------------------
+ 7. ? - Unknown Season
+    [Status] : Missing subtitles for 35 episodes (35 episodes)
+    [Folder] : G:\Movies
+--------------------------------------------------------------------------------
+
+==================================================================
+         2. MOVIES MISSING SUBTITLES (MAIN FILE ONLY)
+==================================================================
+
+ 1. 12 Years a Slave[2013] BRRip XviD-SaM[ETRG].avi (698.7 MB)
+    [Folder] : G:\Movies\12 Years a Slave[2013] BRRip XviD-SaM[ETRG]
+--------------------------------------------------------------------------------
+ 2. 127.hours.720[Teh-Song].mkv (553.1 MB)
+    [Folder] : G:\Movies\127.hours
+--------------------------------------------------------------------------------
+ 3. 2.Guns.2013.720p.BluRay.x264.YIFY.mp4 (810.1 MB)
+    [Folder] : G:\Movies\2 Guns (2013)
+--------------------------------------------------------------------------------
+ 4. 2012.R5.LINE.XviD[www.Farskdis4.com].mkv (498.7 MB)
+    [Folder] : G:\Movies\2012
+--------------------------------------------------------------------------------
+ 5. 21.&.Over.2013.720p.BluRay.x264.YIFY.mp4 (751.4 MB)
+    [Folder] : G:\Movies\21 & Over (2013)
+--------------------------------------------------------------------------------
+ 6. 3.Days.to.Kill.2014.720p.BluRay.x264.YIFY.mp4 (868.6 MB)
+    [Folder] : G:\Movies\3 Days to Kill (2014)
+--------------------------------------------------------------------------------
+ 7. 4.Months.3.Weeks.and.2.Days.2007.720p.HDTV.x264-pTT.mkv (4.37 GB)
+    [Folder] : G:\Movies\4.Months.3.Weeks.and.2.Days.2007.720p.HDTV.x264-pTT
+--------------------------------------------------------------------------------
+ 8. 03 - Gear to Bring.mp4 (172.9 MB)
+    [Folder] : G:\Movies\50.Outdoor.Skills.Everyone.Needs.to.Know.www.VatanDownload.com
+--------------------------------------------------------------------------------
+ 9. A.Good.Day.To.Die.Hard.2013.720p.WEB-DL.X264-WEBiOS.mkv (2.28 GB)
+    [Folder] : G:\Movies\A.Good.Day.To.Die.Hard.2013.720p.WEB-DL.X264-WEBiOS [PublicHD]
+--------------------------------------------------------------------------------
+10. After.Earth.2013.1080p.BluRay.x264.YIFY.mp4 (1.44 GB)
+    [Folder] : G:\Movies\After Earth (2013) [1080p]
+--------------------------------------------------------------------------------
+11. Amelie [Amélie Poulain].2001.BRRip.x264.AAC[5.1]-VLiS.mkv (1.36 GB)
+    [Folder] : G:\Movies\Amelie [Amélie Poulain].2001.BRRip.x264.AAC[5.1]-VLiS
+--------------------------------------------------------------------------------
+12. s4a-assault.on.wall.street.2013.hdrip.xvid.avi (703.7 MB)
+    [Folder] : G:\Movies\Assault.on.Wall.Street.2013.HDRip.XviD-S4A
+--------------------------------------------------------------------------------
+13. August.Osage.County.2013.1080p.BluRay.x264.YIFY.mp4 (1.85 GB)
+    [Folder] : G:\Movies\August Osage County (2013) [1080p]
+--------------------------------------------------------------------------------
+14. Babies.mkv (496.6 MB)
+    [Folder] : G:\Movies\Babies.www.VatanDownload.com
+--------------------------------------------------------------------------------
+15. sparks-botsw-xvid.avi (701.0 MB)
+    [Folder] : G:\Movies\Beasts Of The Southern Wild 2012 LIMITED DVDRip XviD-SPARKS
+--------------------------------------------------------------------------------
+16. Being.Flynn.2012.LIMITED.720p.BluRay.X264-AMIABLE.mkv (4.37 GB)
+    [Folder] : G:\Movies\Being.Flynn.2012.LIMITED.720p.BluRay.X264-AMIABLE [PublicHD]
+--------------------------------------------------------------------------------
+17. Black.Swan.2010.720p[teh-song5].mkv (734.0 MB)
+    [Folder] : G:\Movies\Black.Swan
+--------------------------------------------------------------------------------
+18. Breakfast.at.Tiffanys.1961.HDTV.720p.H264.mp4 (1.20 GB)
+    [Folder] : G:\Movies\Breakfast.at.Tiffanys.1961.HDTV.720p.H264
+--------------------------------------------------------------------------------
+19. Broken.City.2013.TS.XviD.MP3-MiNiSTRY.avi (1.24 GB)
+    [Folder] : G:\Movies\Broken.City.2013.TS.XviD.MP3-MiNiSTRY
+--------------------------------------------------------------------------------
+20. Bullet.To.The.Head.2013.DVDRip.x264.AC3-FooKaS.mkv (1.42 GB)
+    [Folder] : G:\Movies\Bullet.To.The.Head.2013.DVDRip.x264.AC3-FooKaS
+--------------------------------------------------------------------------------
+21. Captain America The First Avenger [1080].mkv (9.30 GB)
+    [Folder] : G:\Movies\Captain America The First Avenger [1080]
+--------------------------------------------------------------------------------
+22. Captain.Phillips.2013.720p.BluRay.x264.YIFY.mp4 (924.3 MB)
+    [Folder] : G:\Movies\Captain Phillips (2013)
+--------------------------------------------------------------------------------
+23. Cinema.Paradiso.1988.720p.BluRay.x264-ESiR.mkv (4.37 GB)
+    [Folder] : G:\Movies\Cinema.Paradiso.1988.720p.BluRay.x264-ESiR
+--------------------------------------------------------------------------------
+24. Cool.Hand.Luke.1967.592x240.25fps.689kbs.96mp3.MultiSub.WunSeeDee.avi (701.6 MB)
+    [Folder] : G:\Movies\Cool.Hand.Luke.1967.592x240.25fps.689kbs.96mp3.MultiSub.WunSeeDee
+--------------------------------------------------------------------------------
+25. Cosmos.A.SpaceTime.Odyssey.E05.720p.BluRay.x264.SoftSub.NightMovie.mkv (329.0 MB)
+    [Folder] : G:\Movies\Cosmos.A.SpaceTime.Odyssey S1
+--------------------------------------------------------------------------------
+26. Dr. Seuss' De Lorax en het Verdwenen Bos (2012) DVDRip NL gesproken DutchReleaseTeam.avi (700.0 MB)
+    [Folder] : G:\Movies\Dr. Seuss' De Lorax en het Verdwenen Bos (2012) DVDRip NL gesproken DutchReleaseTeam
+--------------------------------------------------------------------------------
+27. Drive.2011.SCR.XviD-playXD.avi (706.3 MB)
+    [Folder] : G:\Movies\Drive.2011.SCR.XviD-playXD
+--------------------------------------------------------------------------------
+28. Drug.War.2012.720p.BluRay.x264-ROVERS.mkv (4.37 GB)
+    [Folder] : G:\Movies\Drug.War.2012.720p.BluRay.x264-ROVERS[rarbg]
+--------------------------------------------------------------------------------
+29. Eagle-720p.mkv (698.6 MB)
+    [Folder] : G:\Movies\Eagle
+--------------------------------------------------------------------------------
+30. Elegy[2008]DvDrip-aXXo.avi (701.8 MB)
+    [Folder] : G:\Movies\Elegy[2008]DvDrip-aXXo
+--------------------------------------------------------------------------------
+31. Elysium 2013 R6 x264 AAC-JYK.mkv (1.41 GB)
+    [Folder] : G:\Movies\Elysium 2013 R6 x264 AAC-JYK
+--------------------------------------------------------------------------------
+32. frozen-done.avi (700.2 MB)
+    [Folder] : G:\Movies\Frozen.LiMiTED.DVDRip.XviD-DoNE
+--------------------------------------------------------------------------------
+33. Full.Metal.Jacket.1987.720p.BrRip.YIFY.mp4 (750.7 MB)
+    [Folder] : G:\Movies\Full Metal Jacket (1987)
+--------------------------------------------------------------------------------
+34. G.I. Joe The Rise Of Cobra 2009 720p BluRay DTS x264-MgB.mkv (4.37 GB)
+    [Folder] : G:\Movies\G.I. Joe The Rise Of Cobra 2009 720p BluRay DTS x264-MgB
+--------------------------------------------------------------------------------
+35. G.I..Joe_.Retaliation.2013.720p.BluRay.x264.YIFY.mp4 (867.2 MB)
+    [Folder] : G:\Movies\G.I. Joe_ Retaliation (2013)
+--------------------------------------------------------------------------------
+36. Gambit 2012 DVDRip XviD juggs.avi (700.7 MB)
+    [Folder] : G:\Movies\Gambit 2012 DVDRip XviD juggs
+--------------------------------------------------------------------------------
+37. Getaway.2013.720p.BluRay.x264.YIFY.mp4 (698.2 MB)
+    [Folder] : G:\Movies\Getaway (2013)
+--------------------------------------------------------------------------------
+38. Girl.House.2014.720p.BluRay.x264.YIFY.mp4 (803.9 MB)
+    [Folder] : G:\Movies\Girl House (2014)
+--------------------------------------------------------------------------------
+39. Guinness.World.Records.2008.Top.100.avi (704.7 MB)
+    [Folder] : G:\Movies\Guinness.World.Records.2008.Top.100.www.VatanDownload.com
+--------------------------------------------------------------------------------
+40. Hansel.and.Gretel.2013.1080p.BluRay.x264.YIFY.mp4 (1.45 GB)
+    [Folder] : G:\Movies\Hansel and Gretel Witch Hunters (2013) [1080p]
+--------------------------------------------------------------------------------
+41. Haywire 2011 R5 READNFO XviD AC3-26k.avi (1.89 GB)
+    [Folder] : G:\Movies\Haywire 2011 R5 READNFO XviD AC3-26k
+--------------------------------------------------------------------------------
+42. Homefront 2013 BluRay 720p DTS x264-MgB [ETRG].mkv (4.36 GB)
+    [Folder] : G:\Movies\Homefront 2013 BluRay 720p DTS x264-MgB [ETRG]
+--------------------------------------------------------------------------------
+43. How.I.Live.Now.2013.720p.BluRay.DTS.x264-PublicHD.mkv (4.80 GB)
+    [Folder] : G:\Movies\How.I.Live.Now.2013.720p.BluRay.DTS.x264-PublicHD
+--------------------------------------------------------------------------------
+44. hugo.2011.dvdrip.xvid-amiable.cd1.avi (699.5 MB)
+    [Folder] : G:\Movies\Hugo.2011.DVDRip.XviD- AMIABLE\CD1
+--------------------------------------------------------------------------------
+45. hugo.2011.dvdrip.xvid-amiable.cd2.avi (698.0 MB)
+    [Folder] : G:\Movies\Hugo.2011.DVDRip.XviD- AMIABLE\CD2
+--------------------------------------------------------------------------------
+46. I.Am.Love.2009.Limited.720p.Bluray.X264-DIMENSION.mkv (6.56 GB)
+    [Folder] : G:\Movies\I.Am.Love.2009.Limited.720p.Bluray.X264-DIMENSION
+--------------------------------------------------------------------------------
+47. Identity Thief 2013  WEBRip XviD juggs.avi (701.9 MB)
+    [Folder] : G:\Movies\Identity Thief 2013  WEBRip XviD juggs
+--------------------------------------------------------------------------------
+48. Heaven.mkv (6.56 GB)
+    [Folder] : G:\Movies\In Better World
+--------------------------------------------------------------------------------
+49. Incendies.2010.DVDRip.XviD.AC3.HORiZON-ArtSubs.avi (1.46 GB)
+    [Folder] : G:\Movies\Incendies.2010.DVDRip.XviD.AC3.HORiZON-ArtSubs
+--------------------------------------------------------------------------------
+50. Inception.2010.BRRiP_5.1_720p.x264~PlutO~.mp4 (822.5 MB)
+    [Folder] : G:\Movies\Inception.2010.BRRiP_5.1_720p.x264~PlutO~
+--------------------------------------------------------------------------------
+51. intouchables.2011.french-lang.25fps.624x352.avi (701.2 MB)
+    [Folder] : G:\Movies\intouchables.2011.english
+--------------------------------------------------------------------------------
+52. Jack.Reacher.2012.480p.BRRip.XViD.AC3-NYDIC.avi (1.82 GB)
+    [Folder] : G:\Movies\Jack.Reacher.2012.480p.BRRip.XViD.AC3-NYDIC
+--------------------------------------------------------------------------------
+53. Jumper 2008 R5 LiNE XViD mVs.mkv (297.3 MB)
+    [Folder] : G:\Movies\Jumper 2008
+--------------------------------------------------------------------------------
+54. Just.Like.A.Woman.2012 WEBRip XViD juggs.avi (698.3 MB)
+    [Folder] : G:\Movies\Just.Like.A.Woman.2012 WEBRip XViD juggs
+--------------------------------------------------------------------------------
+55. Killer Elite 2011 HDRip Cropped XVID AC3 BHRG.avi (1.36 GB)
+    [Folder] : G:\Movies\Killer Elite 2011 HDRip Cropped XVID AC3 BHRG
+--------------------------------------------------------------------------------
+56. Killer.Elite.2011.1080p.BluRay.X264-AMIABLE.mkv (7.94 GB)
+    [Folder] : G:\Movies\Killer.Elite.2011.1080p.BluRay.X264-AMIABLE
+--------------------------------------------------------------------------------
+57. Killer.Joe.2011.1080p.BluRay.x264.anoXmous_.mp4 (1.29 GB)
+    [Folder] : G:\Movies\Killer.Joe.2011.1080p.BluRay.x264.anoXmous
+--------------------------------------------------------------------------------
+58. bestdivx-kinyarwanda.avi (699.3 MB)
+    [Folder] : G:\Movies\Kinyarwanda.2011.DVDRip.XviD-BeStDivX
+--------------------------------------------------------------------------------
+59. Kolah Ghermezi 92 01 (www.Downloadha.com).mkv (191.1 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 01 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+60. Kolah Ghermezi 92 02 (www.Downloadha.com).mkv (235.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 02 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+61. Kolah Ghermezi 92 03 (www.Downloadha.com).mkv (227.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 03 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+62. Kolah Ghermezi 92 04 (www.Downloadha.com).mkv (203.6 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 04 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+63. Kolah Ghermezi 92 05 (www.Downloadha.com).mkv (176.1 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 05 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+64. Kolah Ghermezi 92 06 (www.Downloadha.com).mkv (197.6 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 06 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+65. Kolah Ghermezi 92 07 (www.Downloadha.com).mkv (173.5 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 07 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+66. Kolah Ghermezi 92 08 (www.Downloadha.com).mkv (208.3 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 08 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+67. Kolah Ghermezi 92 09 (www.Downloadha.com).mkv (199.8 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 09 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+68. Kolah Ghermezi 92 10 (www.Downloadha.com).mkv (181.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 10 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+69. Kolah Ghermezi 92 11 (www.Downloadha.com).mkv (233.3 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 11 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+70. Kolah Ghermezi 92 12 (www.Downloadha.com).mkv (194.7 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 12 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+71. Kolah Ghermezi 92 13 (www.Downloadha.com).mkv (211.7 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 13 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+72. Kolah Ghermezi 92 14 (www.Downloadha.com).mkv (204.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 14 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+73. Kolah Ghermezi 92 15 (www.Downloadha.com).mkv (214.1 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 15 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+74. Kolah Ghermezi 92 16 (www.Downloadha.com).mkv (182.5 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 16 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+75. Kolah Ghermezi 92 17 (www.Downloadha.com).mkv (157.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 17 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+76. Kolah Ghermezi 92 18 (www.Downloadha.com).mkv (166.2 MB)
+    [Folder] : G:\Movies\Kolah Ghermezi 92\Kolah Ghermezi 92 18 (www.Downloadha.com)
+--------------------------------------------------------------------------------
+77. Le.Havre.2011.720p.BDRip.x264.AC3-Zoo.mkv (2.05 GB)
+    [Folder] : G:\Movies\Le.Havre.2011.720p.BDRip.x264.AC3-Zoo
+--------------------------------------------------------------------------------
+78. Looper.2012.BluRay.720p.x264.YIFY.mp4 (800.8 MB)
+    [Folder] : G:\Movies\Looper (2012)
+--------------------------------------------------------------------------------
+79. Jeux d'enfants(2003)(Love me if you dare)[XviD,ENG SUBS].avi (1.37 GB)
+    [Folder] : G:\Movies\Love.Me.If.You.Dare.DVDRip.XviD-ArenaBG
+--------------------------------------------------------------------------------
+80. Love.[Amour].2012.BRRip.AC3.HORiZON-ArtSubs.avi (1.78 GB)
+    [Folder] : G:\Movies\Love.[Amour].2012.BRRip.AC3.HORiZON-ArtSubs
+--------------------------------------------------------------------------------
+81. marina.abramovic.the.artist.is.present.2012.dvdrip.xvid-wide.avi (700.7 MB)
+    [Folder] : G:\Movies\Marina.Abramovic.The.Artist.Is.Present.2012.DVDRip.XviD-WiDE
+--------------------------------------------------------------------------------
+82. c-marth.marcy.may.marlene.xvid.avi (700.1 MB)
+    [Folder] : G:\Movies\Martha Marcy May Marlene 2011 LIMITED BDRip XviD-Counterfeit
+--------------------------------------------------------------------------------
+83. Mary And Max audio track 2 ch.mp4 (86.0 MB)
+    [Folder] : G:\Movies\Mary And Max 2009 BRRip H264 AAC-SecretMyth (Kingdom-Release)\Audio 2 ch
+--------------------------------------------------------------------------------
+84. Midnight.in.Paris.2011.720p.BrRip.x264.mp4 (600.7 MB)
+    [Folder] : G:\Movies\Midnight In Paris (2011)
+--------------------------------------------------------------------------------
+85. Mission.Impossible.Fallout.2018.1080p.HC.HDRip.x264.AC3.MkvCage.NightMovie.mkv (2.36 GB)
+    [Folder] : G:\Movies\Mission.Impossible.Fallout.2018
+--------------------------------------------------------------------------------
+86. Mr..Morgan's.Last.Love.2013.720p.BluRay.x264.YIFY.mp4 (868.4 MB)
+    [Folder] : G:\Movies\Mr. Morgan's Last Love (2013)
+--------------------------------------------------------------------------------
+87. Need.for.Speed.2014.1080p.BluRay.x264.YIFY.mp4 (1.95 GB)
+    [Folder] : G:\Movies\Need for Speed (2014) [1080p]
+--------------------------------------------------------------------------------
+88. No.One.Lives.2012.BRRip.XviD-ViP3R.avi (699.6 MB)
+    [Folder] : G:\Movies\No.One.Lives.2012.BRRip.XviD-ViP3R
+--------------------------------------------------------------------------------
+89. Now.You.See.Me.2013.NEW.CAM.READNFO.XViD-FANTA.avi (1.49 GB)
+    [Folder] : G:\Movies\Now.You.See.Me.2013.NEW.CAM.READNFO.XViD-FANTA
+--------------------------------------------------------------------------------
+90. Nymphomaniac.Volume.I.2013.1080p.WEB-DL.H264-PublicHD.mkv (3.49 GB)
+    [Folder] : G:\Movies\Nymphomaniac.Volume.I+II.2013.1080p.WEB-DL.H264-PublicHD
+--------------------------------------------------------------------------------
+91. oblivion.2013.720p.bluray.x264-sparks.mkv (5.46 GB)
+    [Folder] : G:\Movies\Oblivion.2013.720p.BluRay.x264-SPARKS [PublicHD]
+--------------------------------------------------------------------------------
+92. Olympus.Has.Fallen.2013.720p.BluRay.x264.YIFY.mp4 (867.8 MB)
+    [Folder] : G:\Movies\Olympus Has Fallen (2013)
+--------------------------------------------------------------------------------
+93. s4a-once.upon.a.time.in.brooklyn.2013.dvdrip.xvid.avi (700.6 MB)
+    [Folder] : G:\Movies\Once.Upon.a.Time.in.Brooklyn.2013.DVDRip.XviD-S4A
+--------------------------------------------------------------------------------
+94. OneLight Workshop DVD 2.avi (701.4 MB)
+    [Folder] : G:\Movies\OneLight.dvd
+--------------------------------------------------------------------------------
+95. Oz the Great and Powerful 2013 1080p BRRip x264 AC3-JYK.mkv (3.37 GB)
+    [Folder] : G:\Movies\Oz the Great and Powerful 2013 1080p BRRip x264 AC3-JYK
+--------------------------------------------------------------------------------
+96. Pacific.Rim.2013.720p.BluRay.x264.YIFY.mp4 (923.8 MB)
+    [Folder] : G:\Movies\Pacific Rim (2013)
+--------------------------------------------------------------------------------
+97. Pain.And.Gain.2013.CAM.READNFO.XviD-SUMOTorrent.avi (818.6 MB)
+    [Folder] : G:\Movies\Pain.And.Gain.2013.CAM.READNFO.XviD-SUMOTorrent
+--------------------------------------------------------------------------------
+98. Paranorman.2012.1080p.BrRip.x264.YIFY.mp4 (1.30 GB)
+    [Folder] : G:\Movies\Paranorman (2012) [1080p]
+--------------------------------------------------------------------------------
+99. Perfect.Love.1996.CD1.DVDRip.AC3.XviD-Fr..avi (699.9 MB)
+    [Folder] : G:\Movies\Parfait Amour.Perfec Love.PARENTE-DVD.Rip.Xvid -(2CDs) MKO - 1996\CD1
+--------------------------------------------------------------------------------
+100. Perfect.Love.1996.CD2.DVDRip.AC3.XviD-Fr.avi (700.0 MB)
+    [Folder] : G:\Movies\Parfait Amour.Perfec Love.PARENTE-DVD.Rip.Xvid -(2CDs) MKO - 1996\CD2
+--------------------------------------------------------------------------------
+101. Parker.2013.720p.BluRay.x264.YIFY.mp4 (870.5 MB)
+    [Folder] : G:\Movies\Parker (2013)
+--------------------------------------------------------------------------------
+102. mater.and.the.ghostlight.2006.dvdrip.xvid.fragment.avi (77.6 MB)
+    [Folder] : G:\Movies\Pixar.Short.Films.Collection.Volume.1.1984-2006.DVDRip.XviD-FRAGMENT\psfcv1.frag
+--------------------------------------------------------------------------------
+103. Pleasure.or.Pain.2013.720p.BluRay.x264.YIFY.mp4 (758.9 MB)
+    [Folder] : G:\Movies\Pleasure or Pain (2013)
+--------------------------------------------------------------------------------
+104. Proof.of.Life.2000.DVDRip.x264.400MB.YIFY.mkv (398.2 MB)
+    [Folder] : G:\Movies\Proof of Life (2000)
+--------------------------------------------------------------------------------
+105. Rear.Window.1954.by_Hitchcock.720p.x264.AAC.MULTISUB.mkv-Zen_Bud.mkv (1.08 GB)
+    [Folder] : G:\Movies\Rear.Window.1954.by_Hitchcock.720p.x264.AAC.MULTISUB.mkv-Zen_Bud
+--------------------------------------------------------------------------------
+106. Requiem.For.A.Dream.Directors.Cut.DVDRip.DivX-QiX.avi (701.6 MB)
+    [Folder] : G:\Movies\Requiem for a Dream (2000)
+--------------------------------------------------------------------------------
+107. Rihanna 777 1080p WEB-DL DD5.1 H.264-PZK.mkv (2.97 GB)
+    [Folder] : G:\Movies\Rihanna.777.1080p.WEB-DL.H264-PZK [PublicHD]
+--------------------------------------------------------------------------------
+108. Rio [1080].mkv (9.00 GB)
+    [Folder] : G:\Movies\Rio [1080]
+--------------------------------------------------------------------------------
+109. Rise of the Planet of the Apes.mkv (5.00 GB)
+    [Folder] : G:\Movies\Rise of the Planet of the Apes
+--------------------------------------------------------------------------------
+110. Road.mkv (4.37 GB)
+    [Folder] : G:\Movies\Road
+--------------------------------------------------------------------------------
+111. Ravishes Russia.CD2.avi (700.8 MB)
+    [Folder] : G:\Movies\Rocco Ravishes Russia
+--------------------------------------------------------------------------------
+112. Roman.Holiday(1953).avi (701.7 MB)
+    [Folder] : G:\Movies\Roman.Holiday[1953][XviD][MP3][Eng].Audrey.Hepburn
+--------------------------------------------------------------------------------
+113. Saving Mr Banks 2013 DVDSCR[AC3] juggs.avi (1.36 GB)
+    [Folder] : G:\Movies\Saving Mr Banks 2013 DVDSCR[AC3] juggs
+--------------------------------------------------------------------------------
+114. Schindlers.List.1993.720p.HDTV.AC3.x264.YIFY.mkv (801.9 MB)
+    [Folder] : G:\Movies\Schindlers List (1993)
+--------------------------------------------------------------------------------
+115. Seven.Psychopaths.2012.1080p.BluRay.x264.anoXmous_.mp4 (1.62 GB)
+    [Folder] : G:\Movies\Seven.Psychopaths.2012.1080p.BluRay.x264.anoXmous
+--------------------------------------------------------------------------------
+116. Shaolin Soccer (2001) [DVDRip].avi (903.6 MB)
+    [Folder] : G:\Movies\Shaolin Soccer [2001]
+--------------------------------------------------------------------------------
+117. Sidewalls.2011.720p.WEB-RE.X264-WEBiOS.mkv (2.47 GB)
+    [Folder] : G:\Movies\Sidewalls.2011.720p.WEB-RE.X264-WEBiOS [PublicHD]
+--------------------------------------------------------------------------------
+118. ams-snitch-720p.mkv (4.37 GB)
+    [Folder] : G:\Movies\Snitch.2013.720p.BluRay.x264-AN0NYM0US [PublicHD]
+--------------------------------------------------------------------------------
+119. Snowpiercer.2013.720P.BRRIP.H264.AAC-MAJESTiC.mp4 (2.81 GB)
+    [Folder] : G:\Movies\Snowpiecer.2013
+--------------------------------------------------------------------------------
+120. Some.Like.It.Hot.1959.512x304.24fps.709kbs.88abr.MultiSub.WunSeeDee.avi (701.1 MB)
+    [Folder] : G:\Movies\Some.Like.It.Hot.1959.512x304.24fps.709kbs.88abr.MultiSub.WunSeeDee
+--------------------------------------------------------------------------------
+121. Spring.Summer.Fall.Winter.And.Spring.2003.DVDRip.XviD-[DXO].avi (700.9 MB)
+    [Folder] : G:\Movies\Spring.Summer.Fall.Winter.And.Spring.2003.DVDRip.XviD-[DXO]
+--------------------------------------------------------------------------------
+122. Man.of.Steel.2013.720p.R6.LiNE.x264.AAC-DiGiTAL.mkv (2.55 GB)
+    [Folder] : G:\Movies\Superman.Man.of.Steel.2013.720p.R6.LiNE.x264.AAC-DiGiTAL
+--------------------------------------------------------------------------------
+123. Surrogates.2009.R5.repack.line.audio.mkv (299.5 MB)
+    [Folder] : G:\Movies\Surrogates 2009
+--------------------------------------------------------------------------------
+124. TaxiDriver720pmkv.mkv (799.2 MB)
+    [Folder] : G:\Movies\Taxi Driver (1976)
+--------------------------------------------------------------------------------
+125. The_Artist_2011_DVDSCR_XviD_-_ZOMBiES.avi (783.8 MB)
+    [Folder] : G:\Movies\The Artist 2011 DVDSCR XviD - ZOMBiES
+--------------------------------------------------------------------------------
+126. The Bad Lieutenant Port of Call New Orleans 2009 DVDRip(www.Film2Movie.com).mkv (399.4 MB)
+    [Folder] : G:\Movies\The Bad Lieutenant 2009
+--------------------------------------------------------------------------------
+127. The Best Of Rocco Siffredi 1.avi (968.1 MB)
+    [Folder] : G:\Movies\The Best Of Rocco Siffredi 1
+--------------------------------------------------------------------------------
+128. THE BOX (2009).mkv (347.1 MB)
+    [Folder] : G:\Movies\The Box 2009
+--------------------------------------------------------------------------------
+129. The.Counselor.2013.720p.BluRay.x264.YIFY.mp4 (981.9 MB)
+    [Folder] : G:\Movies\The Counselor (2013)
+--------------------------------------------------------------------------------
+130. The.Croods.2013.720p.BluRay.x264.YIFY.mp4 (756.4 MB)
+    [Folder] : G:\Movies\The Croods (2013)
+--------------------------------------------------------------------------------
+131. The.Deer.Hunter.1978.BRRip.mkv (691.0 MB)
+    [Folder] : G:\Movies\The Deer Hunter (1978)
+--------------------------------------------------------------------------------
+132. The.Devil's.Advocate.720p.HDTV.x264.YIFY.mkv (652.7 MB)
+    [Folder] : G:\Movies\The Devil's Advocate (1997)
+--------------------------------------------------------------------------------
+133. The Ghost Writer.mp4 (2.00 GB)
+    [Folder] : G:\Movies\The Ghost Writer 2010 720p BRRip x264-HDLiTE (Kingdom-Release)
+--------------------------------------------------------------------------------
+134. The Ghost Writer - 2 Channel.mp4 (119.8 MB)
+    [Folder] : G:\Movies\The Ghost Writer 2010 720p BRRip x264-HDLiTE (Kingdom-Release)\Audio 2 Ch
+--------------------------------------------------------------------------------
+135. The Last Stand (2013) 1080p MKV x264 DTS BDRip [Pioneer].mkv (4.74 GB)
+    [Folder] : G:\Movies\The Last Stand (2013) 1080p MKV x264 DTS BDRip SilverTorrentHD
+--------------------------------------------------------------------------------
+136. The.Lone.Ranger.2013.720p.BluRay.x264.YIFY.mp4 (987.3 MB)
+    [Folder] : G:\Movies\The Lone Ranger (2013)
+--------------------------------------------------------------------------------
+137. Lone.avi (1.45 GB)
+    [Folder] : G:\Movies\The Lone Ranger 2013 TS XViD UNiQUE
+--------------------------------------------------------------------------------
+138. The Manchurian Candidate (1962) 720p BRrip_sujaidr.mkv (902.7 MB)
+    [Folder] : G:\Movies\The Manchurian Candidate (1962) 720p BRrip_sujaidr_TMRG
+--------------------------------------------------------------------------------
+139. Midnight.Meat.Train.2008.m-HD.x264-JoN.mkv (4.17 GB)
+    [Folder] : G:\Movies\The Midnight Meat Train
+--------------------------------------------------------------------------------
+140. The Mirror (1997).avi (697.2 MB)
+    [Folder] : G:\Movies\The Mirror (1997)
+--------------------------------------------------------------------------------
+141. The Place Beyond the Pines[2013]DVDScr XviD-ETRG.avi (698.8 MB)
+    [Folder] : G:\Movies\The Place Beyond the Pines[2013]DVDScr XviD-ETRG
+--------------------------------------------------------------------------------
+142. The.Rebound.R5.XViD(www.vatandownload.com).avi (702.4 MB)
+    [Folder] : G:\Movies\The ReBound 2009
+--------------------------------------------------------------------------------
+143. The Secret Life of Walter Mitty 2013 DVDscr XViD NO1KNOWS.avi (1.84 GB)
+    [Folder] : G:\Movies\The Secret Life of Walter Mitty 2013 DVDscr XViD NO1KNOWS
+--------------------------------------------------------------------------------
+144. The Spectacular Now [2013] HDRip XviD[AC3]-SaM[ETRG].avi (1.45 GB)
+    [Folder] : G:\Movies\The Spectacular Now [2013] HDRip XviD[AC3]-SaM[ETRG]
+--------------------------------------------------------------------------------
+145. The.Usual.Suspects.1995.m720p.mkv (499.6 MB)
+    [Folder] : G:\Movies\The Usual Suspects (1995)
+--------------------------------------------------------------------------------
+146. The.Wolf.of.Wall.Street.2013.720p.BluRay.x264.YIFY.mp4 (1009.0 MB)
+    [Folder] : G:\Movies\The Wolf of Wall Street (2013)
+--------------------------------------------------------------------------------
+147. The Worlds End (2013) DVDRip XviD-MAXSPEED www.torentz.3xforum.ro.avi (1.36 GB)
+    [Folder] : G:\Movies\The Worlds End (2013) DVDRip XviD-MAXSPEED
+--------------------------------------------------------------------------------
+148. psig-tasm.2012.retail.dvdrip.xvid.avi (1.37 GB)
+    [Folder] : G:\Movies\The.Amazing.Spider-Man.2012.RETAiL.DVDRiP.XViD-PSiG
+--------------------------------------------------------------------------------
+149. s4a-the.best.offer.2013.brrip.xvid.avi (705.6 MB)
+    [Folder] : G:\Movies\The.Best.Offer.2013.BRRip.XviD-S4A
+--------------------------------------------------------------------------------
+150. s4a-the.bling.ring.2013.brrip.xvid.avi (700.1 MB)
+    [Folder] : G:\Movies\The.Bling.Ring.2013.BRRip.XviD-S4A
+--------------------------------------------------------------------------------
+151. sparks-tdnr-xvid.cd1.avi (697.8 MB)
+    [Folder] : G:\Movies\The.Dark.Knight.Rises.2012.BDRip.XviD-SPARKS\CD1
+--------------------------------------------------------------------------------
+152. sparks-tdnr-xvid.cd2.avi (700.3 MB)
+    [Folder] : G:\Movies\The.Dark.Knight.Rises.2012.BDRip.XviD-SPARKS\CD2
+--------------------------------------------------------------------------------
+153. The.Descendants.2011.DVDSCR.XviD-GooN.avi (699.5 MB)
+    [Folder] : G:\Movies\The.Descendants.2011.DVDSCR.XviD-GooN
+--------------------------------------------------------------------------------
+154. The.Grandmaster.2013.BRRip.XviD-PsiX.avi (695.7 MB)
+    [Folder] : G:\Movies\The.Grandmaster.2013.BRRip.XviD-PsiX
+--------------------------------------------------------------------------------
+155. The.Painting.2011.720p.BluRay.DTS.x264-PublicHD.mkv (4.33 GB)
+    [Folder] : G:\Movies\The.Painting.2011.720p.BluRay.DTS.x264-PublicHD
+--------------------------------------------------------------------------------
+156. The.Place.Beyond.the.Pines.2012.DVDSCR.XviD.AC3-PTpOWeR.avi (1.38 GB)
+    [Folder] : G:\Movies\The.Place.Beyond.the.Pines.2012.DVDSCR.XviD.AC3-PTpOWeR
+--------------------------------------------------------------------------------
+157. The.Purge.2013.WEBRip.R6.XViD.AC3 - W00D.avi (694.2 MB)
+    [Folder] : G:\Movies\The.Purge.2013.WEBRip.R6.XViD.AC3 - W00D
+--------------------------------------------------------------------------------
+158. Le.chat.du.rabbin.2011.720p.BluRay.DTS.x264-TayTO.mkv (2.20 GB)
+    [Folder] : G:\Movies\The.Rabbis.Cat.2011.720p.BluRay.DTS.x264-TayTO [PublicHD]
+--------------------------------------------------------------------------------
+159. The.Skin.I.Live.In.2011.720p.Bluray.x264.anoXmous.mp4 (699.3 MB)
+    [Folder] : G:\Movies\The.Skin.I.Live.In.2011.720p.Bluray.x264.anoXmous
+--------------------------------------------------------------------------------
+160. The.Way.Back.2010.1080p.MKV.x264.AC3.DTS.NLSubs-DMT.mkv (10.44 GB)
+    [Folder] : G:\Movies\The.Way.Back.2010.1080p.MKV.x264.AC3.DTS.NLSubs-DMT
+--------------------------------------------------------------------------------
+161. Three.Colors.Red.1994.PROPER.1080p.BluRay.x264-CiNEFiLE.mkv (6.55 GB)
+    [Folder] : G:\Movies\Three.Colors.Red.1994.PROPER.1080p.BluRay.x264-CiNEFiLE
+--------------------------------------------------------------------------------
+162. Tillsammans.avi (670.3 MB)
+    [Folder] : G:\Movies\Tillsammans (Together)
+--------------------------------------------------------------------------------
+163. ttw-war.avi (1.46 GB)
+    [Folder] : G:\Movies\To.the.wonder.2012.BDRip.XviD.AC3-WAR
+--------------------------------------------------------------------------------
+164. bs5-trance.avi (1.37 GB)
+    [Folder] : G:\Movies\Trance 2013 BRRip XviD-BS5
+--------------------------------------------------------------------------------
+165. Trust.2011.720p.BRRip.x264.AC3.dxva-HDLiTE.mkv (2.29 GB)
+    [Folder] : G:\Movies\Trust.2011.720p.BRRip.x264.AC3.dxva-HDLiTE
+--------------------------------------------------------------------------------
+166. Warrior.mkv (5.46 GB)
+    [Folder] : G:\Movies\Warrior
+--------------------------------------------------------------------------------
+167. White House Down 2013 TS x264-THC.mp4 (1.27 GB)
+    [Folder] : G:\Movies\White House Down 2013 TS x264-THC
+--------------------------------------------------------------------------------
+168. World War Z.[2013].720p.INTERNAL.TS.DIVX.[Eng]-DUQA®.avi (2.08 GB)
+    [Folder] : G:\Movies\World War Z.[2013].720p.INTERNAL.TS.DIVX.[Eng]-DUQA®
+--------------------------------------------------------------------------------
+169. www.TamilRockers.com - Kaaka Muttai (2015)[720p - HDRip - x264 - AC3 5.1 - 1.4GB - Tamil].mkv (1.43 GB)
+    [Folder] : G:\Movies\www.TamilRockers.com - Kaaka Muttai (2015)[720p - HDRip - x264 - AC3 5.1 - 1.4GB - Tamil]
+--------------------------------------------------------------------------------
+170. Dandoon Tala 1 - Episode 4 _ IranProud.com.mp4 (632.1 MB)
+    [Folder] : G:\Movies\دندان طلا
+--------------------------------------------------------------------------------
